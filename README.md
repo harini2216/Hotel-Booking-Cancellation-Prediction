@@ -47,7 +47,15 @@ Random Forest Classifier
 - ROC-AUC Score
 
 ## Results
-Actual model evaluation results will be added after training.
+Tested on 17,480 bookings (20% of the data, after removing duplicates).
+
+- Accuracy: 84.6% (always predicting "not cancelled" would give about 72.5%)
+- Precision (cancelled): 0.77
+- Recall (cancelled): 0.62
+- F1-score (cancelled): 0.69
+- ROC-AUC: 0.91
+
+Lead time was the most important feature in the Random Forest model.
 
 ## Conclusion
 This project demonstrates how Machine Learning can be used to predict hotel booking cancellations and identify patterns in hotel reservation data.
